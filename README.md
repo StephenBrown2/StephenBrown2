@@ -27,8 +27,8 @@ Here are some stats about me:
 
 #### 🔭 Latest releases I've contributed to
 
-- [agigante80/actual-mcp-server](https://github.com/agigante80/actual-mcp-server) ([v0.47.1](https://github.com/agigante80/actual-mcp-server/releases/tag/v0.47.1), today) - Talk to your self-hosted Actual Budget from any MCP client: a remote HTTP server for LibreChat/LobeChat or a local stdio process for Claude Desktop, with 100 tools for transactions, budgets, rules, and bank sync. No Docker needed for local use.
-- [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) ([edge](https://github.com/StephenBrown2/supercharger_bingo/releases/tag/edge), 1 day ago) - Local first Flutter app to allow check-ins to Tesla Supercharger locations
+- [agigante80/actual-mcp-server](https://github.com/agigante80/actual-mcp-server) ([v0.47.1](https://github.com/agigante80/actual-mcp-server/releases/tag/v0.47.1), 1 day ago) - Talk to your self-hosted Actual Budget from any MCP client: a remote HTTP server for LibreChat/LobeChat or a local stdio process for Claude Desktop, with 100 tools for transactions, budgets, rules, and bank sync. No Docker needed for local use.
+- [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) ([edge](https://github.com/StephenBrown2/supercharger_bingo/releases/tag/edge), 2 days ago) - Local first Flutter app to allow check-ins to Tesla Supercharger locations
 - [actualbudget/actual](https://github.com/actualbudget/actual) ([v26.12.0](https://github.com/actualbudget/actual/releases/tag/v26.12.0), 2 weeks ago) - A local-first personal finance app
 - [StephenBrown2/ynab-export](https://github.com/StephenBrown2/ynab-export) ([v0.0.5](https://github.com/StephenBrown2/ynab-export/releases/tag/v0.0.5), 11 months ago) - A simple tool to export YNAB budget json
 
