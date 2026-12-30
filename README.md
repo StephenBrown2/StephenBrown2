@@ -17,9 +17,9 @@ Here are some stats about me:
 
 #### 👷 Check out what I've recently contributed to
 
-- [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) - Local first Flutter app to allow check-ins to Tesla Supercharger locations (5 days ago)
-- [StephenBrown2/resume](https://github.com/StephenBrown2/resume) -  (5 days ago)
-- [StephenBrown2/podstats](https://github.com/StephenBrown2/podstats) - Vibe-coded Podcast OPML parser and prioritizer (5 days ago)
+- [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) - Local first Flutter app to allow check-ins to Tesla Supercharger locations (6 days ago)
+- [StephenBrown2/resume](https://github.com/StephenBrown2/resume) -  (6 days ago)
+- [StephenBrown2/podstats](https://github.com/StephenBrown2/podstats) - Vibe-coded Podcast OPML parser and prioritizer (6 days ago)
 - [nightscout/AndroidAPS](https://github.com/nightscout/AndroidAPS) - Opensource automated insulin delivery system (closed loop) (2 weeks ago)
 - [StephenBrown2/bible-reading-plan](https://github.com/StephenBrown2/bible-reading-plan) -  (2 weeks ago)
 
@@ -27,8 +27,8 @@ Here are some stats about me:
 
 #### 🔭 Latest releases I've contributed to
 
-- [nightscout/AndroidAPS](https://github.com/nightscout/AndroidAPS) ([4.0.2](https://github.com/nightscout/AndroidAPS/releases/tag/4.0.2), today) - Opensource automated insulin delivery system (closed loop)
-- [agigante80/actual-mcp-server](https://github.com/agigante80/actual-mcp-server) ([v0.47.2](https://github.com/agigante80/actual-mcp-server/releases/tag/v0.47.2), 2 days ago) - Talk to your self-hosted Actual Budget from any MCP client: a remote HTTP server for LibreChat/LobeChat or a local stdio process for Claude Desktop, with 100 tools for transactions, budgets, rules, and bank sync. No Docker needed for local use.
+- [nightscout/AndroidAPS](https://github.com/nightscout/AndroidAPS) ([4.0.2](https://github.com/nightscout/AndroidAPS/releases/tag/4.0.2), 1 day ago) - Opensource automated insulin delivery system (closed loop)
+- [agigante80/actual-mcp-server](https://github.com/agigante80/actual-mcp-server) ([v0.47.2](https://github.com/agigante80/actual-mcp-server/releases/tag/v0.47.2), 3 days ago) - Talk to your self-hosted Actual Budget from any MCP client: a remote HTTP server for LibreChat/LobeChat or a local stdio process for Claude Desktop, with 100 tools for transactions, budgets, rules, and bank sync. No Docker needed for local use.
 - [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) ([edge](https://github.com/StephenBrown2/supercharger_bingo/releases/tag/edge), 1 week ago) - Local first Flutter app to allow check-ins to Tesla Supercharger locations
 - [actualbudget/actual](https://github.com/actualbudget/actual) ([v26.12.0](https://github.com/actualbudget/actual/releases/tag/v26.12.0), 4 weeks ago) - A local-first personal finance app
 - [StephenBrown2/ynab-export](https://github.com/StephenBrown2/ynab-export) ([v0.0.5](https://github.com/StephenBrown2/ynab-export/releases/tag/v0.0.5), 11 months ago) - A simple tool to export YNAB budget json
