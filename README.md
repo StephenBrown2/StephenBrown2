@@ -20,8 +20,8 @@ Here are some stats about me:
 - [StephenBrown2/supercharger_bingo](https://github.com/StephenBrown2/supercharger_bingo) - Local first Flutter app to allow check-ins to Tesla Supercharger locations (1 week ago)
 - [StephenBrown2/resume](https://github.com/StephenBrown2/resume) -  (1 week ago)
 - [StephenBrown2/podstats](https://github.com/StephenBrown2/podstats) - Vibe-coded Podcast OPML parser and prioritizer (1 week ago)
+- [commenthol/date-holidays](https://github.com/commenthol/date-holidays) - worldwide holidays (1 week ago)
 - [nightscout/AndroidAPS](https://github.com/nightscout/AndroidAPS) - Opensource automated insulin delivery system (closed loop) (3 weeks ago)
-- [StephenBrown2/bible-reading-plan](https://github.com/StephenBrown2/bible-reading-plan) -  (3 weeks ago)
 
 
 
